@@ -950,3 +950,15 @@ p {
   white-space: pre-wrap;
 }
 
+/* ---------- ЖИРНЫЕ ЗАГОЛОВКИ (bold serif) ---------- */
+h1, h2, h3,
+.logo,
+.section-title,
+.card-title,
+.work-title,
+.hero-stat-num,
+.admin-title,
+.quote-block blockquote {
+  font-weight: var(--fw-bold);
+}
+
